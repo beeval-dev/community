@@ -1,0 +1,25 @@
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: What are you trying to do?
+      description: What you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you tried
+      description: Steps, the case text, or the error message. Remove every secret first.
+  - type: input
+    id: where
+    attributes:
+      label: Where it runs
+      description: For example, "agent on Windows 11, Chrome", or "BrowserStack, Android".
+  - type: checkboxes
+    id: secrets
+    attributes:
+      label: Before posting
+      options:
+        - label: I removed passwords, tokens, keys, personal data and production data.
+          required: true
